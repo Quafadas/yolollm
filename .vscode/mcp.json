@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "llm4s_first-metals": {
+      "url": "http://localhost:61814/mcp",
+      "type": "http"
+    }
+  }
+}
